@@ -6,9 +6,9 @@ int ft_get_index(int tab[], int size, int search)
     while (i < size)
     {
         if (tab[i] == search)
-        {
+        
             return (i);
-        }
+        
         i = i + 1;
     }
     return (-1);
